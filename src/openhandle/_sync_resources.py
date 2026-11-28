@@ -2995,7 +2995,7 @@ class TwitterSearchSuggestionsResource:
     def list(self, *, q: str, freshness: Freshness | None = None, cursor: str | None = None, timeout: float | None = None, max_retries: int | None = None) -> Page[models.TwitterProfile]:
         """Search suggestions
 
-        Search suggestions from public Twitter data. Test and Live use the same route, parameters, response schema, pagination, and errors. In Test, null means unavailable, not zero.
+        Deprecated: X removed its search suggestions in November 2026. This operation answers HTTP 410 with UPSTREAM_DISCONTINUED and has no replacement. Use search users for profile lookups. Search suggestions from public Twitter data. Test and Live use the same route, parameters, response schema, pagination, and errors. In Test, null means unavailable, not zero.
 
         Example:
             openhandle.twitter.search.suggestions.list(q="synthetic", freshness="24h")
