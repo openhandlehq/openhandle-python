@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.2.12](https://github.com/openhandlehq/openhandle-python/compare/v1.2.11...v1.2.12) (2026-11-28)
+
+
+### Features
+
+* sync API contract ([c74af00](https://github.com/openhandlehq/openhandle-python/commit/c74af00e8cffb53f34059ada6265701927c35cb8))
+* sync SDK source ([63bd72d](https://github.com/openhandlehq/openhandle-python/commit/63bd72d97697fc4ad11bd7335ce9025ba7f7ae80))
+
 ## [1.2.11](https://github.com/openhandlehq/openhandle-python/compare/v1.2.10...v1.2.11) (2026-11-23)
 
 
